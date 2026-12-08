@@ -1,0 +1,8 @@
+# 비밀키: 절대 GitHub에 올리지 않습니다
+program-keypair.json
+wallet.json
+*.json.bak
+node_modules/
+target/
+.vercel/
+.DS_Store

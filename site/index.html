@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Busan OCCS Credit</title><meta name="claude:search" content="Website for Busan OCCS Credit (BOC), a hackathon project that records shipboard carbon capture on Solana. Home, About and Console pages in a light design with a ship image."><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{--ink:#10201f;--mute:#5d6d69;--line:#e3e8e4;--g:#0b6b5c;--soft:#f5f7f5}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.6 "Instrument Sans",system-ui,sans-serif}
+.w{max-width:1120px;margin:auto;padding:0 24px}header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}header .w{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}header b{font-size:20px;margin-right:12px}
+nav{display:flex;gap:4px}nav a{padding:7px 14px;border-radius:99px;color:var(--mute);text-decoration:none}nav a[aria-current]{background:var(--soft);color:var(--ink)}
+button,.cta{background:var(--ink);color:#fff;border:0;border-radius:99px;padding:11px 20px;font:500 14px "Instrument Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}#connect{margin-left:auto}button:disabled{opacity:.5}
+main{min-height:75vh;padding-bottom:72px}h1{font-size:clamp(34px,5vw,56px);line-height:1.1;letter-spacing:-.03em;font-weight:500;margin:0 0 14px}h2{font-size:22px;font-weight:500;letter-spacing:-.01em;margin:0 0 14px}h3{font-size:16px;margin:0 0 4px}p{color:var(--mute);margin:0 0 12px}a{color:var(--ink)}
+.top{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;padding:56px 0 32px}.top p{font-size:18px}
+.photo{display:block;width:100%;height:auto;border-radius:20px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px}.three div{border-top:1px solid var(--ink);padding-top:14px}
+.row2{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:40px 0;border-top:1px solid var(--line)}
+.band{display:grid;grid-template-columns:1fr 1fr;gap:24px}.band .card{border:0;padding:0}.steps{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}.stats b{display:block;font-size:28px;font-weight:500}.stats span{color:var(--mute);font-size:13px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;margin-bottom:40px}.layout aside h2{margin-top:24px}
+.row{display:grid;grid-template-columns:1fr 1fr 180px;gap:12px;align-items:end;padding:16px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row p{margin:0}
+label{font-size:13px;color:var(--mute)}input{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+#bal{font-size:40px}#status{color:var(--g);margin:8px 0 0}ol{list-style:none;padding:0;margin:0}li{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.g{color:var(--g)}
+.scroll{overflow-x:auto;padding:0}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:400}tr:last-child td{border:0}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--mute);overflow-wrap:anywhere}[hidden]{display:none!important}
+@media(max-width:800px){th,td{padding:10px 8px;font-size:14px}.top,.row2,.layout,.three,.band,.steps,.row{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div class="w"><b>BOC</b><nav><a href="#home">Home</a><a href="#about">About</a><a href="#console">Console</a></nav><button id="connect">Connect wallet</button></div></header>
+<main class="w">
+<div data-page="home"><div class="top"><h1>Carbon captured at sea, credited on-chain.</h1><div><p>Busan OCCS Credit records one verified tonne of CO₂ captured onboard as one BOC on Solana.</p><a class="cta" href="#console">Open console</a></div></div><img class="photo" src="hero.jpg" alt="Concept image of a ship with carbon capture tanks">
+<div class="three"><div><h3>Captured onboard</h3><p>Starts from capture equipment on a working ship.</p></div><div><h3>Rooted in Busan</h3><p>Designed around Busan’s ship equipment testing and certification plans.</p></div><div><h3>Retired once</h3><p>Used credits are burned on-chain.</p></div></div></div>
+<div data-page="about" hidden><div class="top"><h1>About the project</h1><p>Why we are building BOC, why in Busan, and what works today.</p></div><section class="row2"><h2>Why we are building this</h2><div><div class="band"><div class="card"><h3>The problem</h3><p>Shipping faces tighter carbon rules, including the EU ETS and ongoing IMO net-zero talks. Capture results need a record that others can check.</p></div><div class="card"><h3>Supply</h3><p>CO₂ captured and liquefied by onboard carbon capture and storage (OCCS), confirmed by sensor data and a verifier.</p></div><div class="card"><h3>Demand</h3><p>Shipping companies that want capture performance recognised, and institutions looking for shipping-specific carbon credits.</p></div><div class="card"><h3>What is different</h3><p>Credits start from equipment on a ship, linked to Busan’s local testing and certification base.</p></div></div></div></section><section class="row2"><h2>Why Busan</h2><div><div class="band"><div class="card"><h3>Proven at sea</h3><p>Busan-based PANASIA took part with HMM, Samsung Heavy Industries and Korean Register in a trial on an operating 2,200 TEU container ship. Liquefied CO₂ of 99.9% purity or higher was used to make methanol.</p></div><div class="card"><h3>Certification centre</h3><p>Busan City, KTR and Korean Register plan a global certification support centre in Myeongji, targeted for completion in October 2027. It will analyse the purity of captured CO₂.</p></div><div class="card"><h3>Onboard verification</h3><p>The same programme plans onboard performance verification of PANASIA’s capture system for government certification.</p></div></div><p>Sources: <a href="https://www.newsis.com/view/NISX20250718_0003257119">Newsis, Jul 2025</a> · <a href="https://www.etoday.co.kr/news/view/2654475">eToday</a> · <a href="https://zdnet.co.kr/view/?no=20261201141657">ZDNet Korea, Dec 2026</a></p></div></section><section class="row2"><h2>How it works</h2><div><div class="steps"><div><b>1. Register</b><p>Each vessel gets one record tied to its IMO number.</p></div><div><b>2. Report</b><p>The shipowner logs CO₂ captured on each voyage.</p></div><div><b>3. Verify</b><p>The verifier signs, and BOC is minted once per report.</p></div><div><b>4. Retire</b><p>Used credits are burned so they cannot be reused.</p></div></div><p>Why Solana: low fees suit small, frequent reports and mints, and tokens can connect to DeFi later.</p></div></section><section class="row2"><h2>Today and next</h2><div><div class="band"><div class="card"><h3>Working in this MVP</h3><p>Vessel registry by IMO number, voyage capture reports, verifier-signed minting (SPL Token) and burning. The verifier is a stand-in wallet.</p></div><div class="card"><h3>Next</h3><p>Equipment serial and model registry, purity and fuel data, signed sensor feed, Token-2022 transfer controls, retirement certificates.</p></div><div class="card"><h3>With partners</h3><p>Connect verification data from Korean Register and the Busan centre.</p></div></div></div></section></div>
+<div data-page="console" hidden><div class="top"><h1>Console</h1><p>Register, report, verify and retire on Solana devnet.</p></div><div class="stats" id="overview"><div class="card"><b id="s1">–</b><span>BOC issued</span></div><div class="card"><b id="s2">–</b><span>BOC retired</span></div><div class="card"><b id="s3">–</b><span>Tonnes pending</span></div><div class="card"><b id="s4">–</b><span>Vessels</span></div></div>
+
+<div class="layout"><div><h2>Issue and retire</h2><div class="card">
+<div class="row"><label>IMO number<input id="imo" value="9999999"></label><button data-a="initialize">Create BOC token</button><button data-a="register">Register vessel</button></div>
+<div class="row"><label>Voyage number<input id="voy" value="1"></label><label>CO₂ captured (t)<input id="ton" value="120"></label><button data-a="submit">Submit report</button></div>
+<div class="row"><p>Verifier approval for the IMO and voyage above.</p><span></span><button data-a="verify">Verify and mint</button></div>
+<div class="row"><label>Amount to retire (BOC)<input id="ret" value="50"></label><span></span><button data-a="retire">Retire credits</button></div></div></div><aside><div class="card"><p>Your balance</p><span id="bal">–</span> BOC<p id="status" role="status">Connect Phantom (devnet) to start.</p></div>
+<h2>Your activity</h2><div class="card"><p id="empty">Transactions from this session appear here.</p><ol id="log"></ol></div></aside></div><h2>Capture reports</h2><div class="card scroll"><table><thead><tr><th>IMO</th><th>Voyage</th><th>Captured</th><th>Status</th></tr></thead><tbody id="rows"><tr><td colspan="4">No reports yet.</td></tr></tbody></table></div></div>
+</main><footer><div class="w">Hackathon project. Not affiliated with or endorsed by PANASIA, HMM, KTR, Korean Register or Busan City. BOC is not a certified carbon credit and cannot currently be used for regulatory compliance.<div id="pid"></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@solana/web3.js@1.98.4/lib/index.iife.min.js"></script><script src="boc.js"></script><script>
+const $=i=>document.getElementById(i),w3=solanaWeb3,B=makeBoc(w3),c=new w3.Connection(w3.clusterApiUrl("devnet"),"confirmed");let me,busy;const seen=new Set();
+function friendly(e){const m=String(e&&e.message||e);
+ if(/Error Code: ConstraintHasOne/.test(m))return "Only the vessel owner or the verifier can do this.";
+ const am=m.match(/Error Message: ([^."\\\]]+)/);
+ if(am){const t=am[1].trim();return t[0].toUpperCase()+t.slice(1)+"."}
+ if(/already in use/.test(m))return "That record already exists. Use a different IMO or voyage number.";
+ if(/reject|denied|cancel/i.test(m))return "You cancelled the request in your wallet.";
+ if(/insufficient (funds|lamports)|debit an account/i.test(m))return "Your wallet needs more devnet SOL.";
+ if(/blockhash/i.test(m))return "The network was busy. Try again.";
+ return m.split(" Logs:")[0].slice(0,180)}
+$("pid").textContent="Program ID: "+PROGRAM;
+async function mint(){const a=await c.getAccountInfo(B.config);return a&&new w3.PublicKey(a.data.slice(40,72))}
+async function refresh(){const m=await mint();let v=0;if(m&&await c.getAccountInfo(B.ata(me,m)))v=(await c.getTokenAccountBalance(B.ata(me,m))).value.uiAmountString;$("bal").textContent=v}
+$("connect").onclick=async()=>{try{if(!window.solana)throw Error("Install the Phantom extension.");me=(await solana.connect()).publicKey;$("connect").textContent=me.toString().slice(0,4)+"…";$("status").textContent="Wallet connected.";await refresh()}catch(e){$("status").textContent="Could not connect: "+friendly(e)}};
+const num=i=>{const v=$(i).value.trim();if(!/^[1-9]\d{0,11}$/.test(v))throw Error("Enter a whole number of 1 or more.");return Number(v)};
+document.querySelectorAll("[data-a]").forEach(b=>b.onclick=async()=>{if(busy)return;busy=1;b.disabled=true;try{
+if(!me)throw Error("Connect your wallet first.");const a=b.dataset.a;let ix,extra,m=await mint();
+if(a==="initialize"){if(m)throw Error("The BOC token already exists.");extra=w3.Keypair.generate();ix=await B.initialize(me,extra.publicKey)}
+else{if(!m)throw Error("Create the BOC token first.");
+if(a==="register")ix=await B.register(me,num("imo"));
+if(a==="submit")ix=await B.submit(me,num("imo"),num("voy"),num("ton"));
+if(a==="verify")ix=await B.verify(me,me,num("imo"),num("voy"),m);
+if(a==="retire")ix=await B.retire(me,m,num("ret"))}
+const t=new w3.Transaction().add(...[ix].flat());t.feePayer=me;const h=await c.getLatestBlockhash();t.recentBlockhash=h.blockhash;if(extra)t.partialSign(extra);
+$("status").textContent="Approve the transaction in your wallet.";const s=await solana.signTransaction(t),sig=await c.sendRawTransaction(s.serialize());
+const r=await c.confirmTransaction({signature:sig,...h});if(r.value.err)throw Error("Transaction failed");
+if(seen.has(sig)){$("status").textContent="Already confirmed. Nothing new happened.";busy=0;b.disabled=false;return}seen.add(sig);
+const li=document.createElement("li"),l=document.createElement("a");l.href=`https://explorer.solana.com/tx/${sig}?cluster=devnet`;l.target="_blank";l.textContent=b.textContent+": "+sig;li.append(l);$("empty")?.remove();$("log").prepend(li);$("status").textContent="Confirmed.";await refresh();load()
+}catch(e){$("status").textContent="Failed: "+friendly(e)}busy=0;b.disabled=false});
+
+async function load(){try{
+const P=new w3.PublicKey(PROGRAM),get=n=>c.getProgramAccounts(P,{filters:[{dataSize:n}]});
+const [reports,vessels]=await Promise.all([get(57),get(48)]),imo={};
+const u=(d,o)=>Number(new DataView(d.buffer,d.byteOffset).getBigUint64(o,true));
+vessels.forEach(v=>imo[v.pubkey]=u(v.account.data,40));
+let issued=0,pending=0;const rows=reports.map(({account:{data:d}})=>{const t=u(d,48),ok=d[56];ok?issued+=t:pending+=t;
+return `<tr><td>${imo[new w3.PublicKey(d.slice(8,40))]??"-"}</td><td>${u(d,40)}</td><td>${t} t</td><td class="${ok?"g":""}">${ok?"Issued":"Pending"}</td></tr>`});
+if(rows.length)$("rows").innerHTML=rows.join("");
+const m=await mint(),supply=m?(await c.getTokenSupply(m)).value.uiAmount:0;
+$("s1").textContent=issued;$("s2").textContent=m?+(issued-supply).toFixed(3):0;$("s3").textContent=pending;$("s4").textContent=vessels.length;
+}catch(e){$("rows").innerHTML='<tr><td colspan="4">Could not read devnet. Reload to try again.</td></tr>'}}
+load();
+function route(){const h=location.hash.slice(1),p=["about","console"].includes(h)?h:"home";document.querySelectorAll("[data-page]").forEach(e=>e.hidden=e.dataset.page!==p);document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+p?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));$("connect").hidden=p!=="console";scrollTo(0,0)}
+addEventListener("hashchange",route);route();</script></body></html>
